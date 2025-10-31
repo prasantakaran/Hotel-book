@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1084797296573",
+    "project_id": "hotelbook-4b6e6",
+    "storage_bucket": "hotelbook-4b6e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084797296573:android:3a8207664901575e9dfcd4",
+        "android_client_info": {
+          "package_name": "com.example.hotel_book"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1084797296573-304b532q1fq05qd6ikspdtvibq7rnvbv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hotel_book",
+            "certificate_hash": "090db2951e19c9cdda51778b689cc988c9fc2ca3"
+          }
+        },
+        {
+          "client_id": "1084797296573-h0ln5br7isi4ctcp6u2d9prajgqcl9e8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwzeG6a0J_X2kHB9-VXCcHbWlXPnZsyUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1084797296573-h0ln5br7isi4ctcp6u2d9prajgqcl9e8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
